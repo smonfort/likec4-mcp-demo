@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "dev": "likec4 dev",
+    "build": "likec4 build",
+    "mcp": "likec4 mcp --http"
+  },
+  "devDependencies": {
+    "likec4": "^1.52.0"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "likec4": {
+      "type": "http",
+      "url": "http://localhost:33335/mcp"
+    }
+  }
+}
