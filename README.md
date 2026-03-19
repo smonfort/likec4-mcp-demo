@@ -54,6 +54,24 @@ Claude can then query the architecture model directly, for example:
 - _"Who calls the backend?"_
 - _"Show me the frontend dependencies."_
 
+### Generate web components
+
+Generate a self-contained JavaScript bundle of web components for all views:
+
+```bash
+pnpm generate-components
+```
+
+This produces `likec4-mcp-demo.js` in the project root. Include it in any HTML page and use the `<likec4-mcp-demo-view>` custom element to embed interactive diagrams:
+
+```html
+<script src="./likec4-mcp-demo.js"></script>
+
+<likec4-mcp-demo-view view-id="index" />
+```
+
+Replace `index` with any view ID defined in your model. Each component renders the corresponding diagram and supports pan/zoom interactions.
+
 ## Source
 
 Model defined in [`architecture.c4`](./architecture.c4).

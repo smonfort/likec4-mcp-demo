@@ -9,6 +9,7 @@ out/
 
 # LikeC4 generated files
 *.generated.*
+likec4-mcp-demo.js
 
 # Logs
 *.log

@@ -2,7 +2,8 @@
   "scripts": {
     "dev": "likec4 dev",
     "build": "likec4 build",
-    "mcp": "likec4 mcp --http"
+    "mcp": "likec4 mcp --http",
+    "generate-components": "likec4 codegen webcomponent -w likec4-mcp-demo -o ./likec4-mcp-demo.js"
   },
   "devDependencies": {
     "likec4": "^1.52.0"
